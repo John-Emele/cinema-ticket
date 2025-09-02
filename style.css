@@ -1,0 +1,776 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'calibri';
+}
+
+.background{
+    /* background-color: rgb(0, 0, 0); */
+    background-image: url('Images/banner.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.background-2{
+    /* background-color: rgb(0, 0, 0); */
+    background-image: linear-gradient( to right, rgb(47, 46, 46, .40), rgb(0, 0, 0)), url('Images/banner.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.background-3{
+    background-color: black;
+}
+
+.background-4{
+    /* background-color: rgb(0, 0, 0); */
+    background-image: linear-gradient(to right, rgb(47, 46, 46, .40), rgb(0, 0, 0)), url('Images/bg-4.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding: 20px 0px;
+}
+
+.background-5{
+    /* background-color: rgb(0, 0, 0); */
+    background-image: linear-gradient( to right, rgb(47, 46, 46, .40), rgb(0, 0, 0)), url('Images/payment-img.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.background-6{
+    /* background-color: rgb(0, 0, 0); */
+    background-image: linear-gradient( to right, rgb(47, 46, 46, .30), rgb(0, 0, 0, .3)), url('Images/ticket.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.header{
+    width: 60%;
+    margin: auto;
+    margin-top: 200px;
+    margin-bottom: 30px;
+}
+
+.header h1{
+     color: goldenrod;
+     font-size: 45px;
+     text-transform: uppercase;
+     text-align: center;
+}
+.header P {
+    color: white;
+    font-size: 20px;
+    text-align: center;
+}
+
+.header-ul{
+    width: 30%;
+    margin: auto;
+}
+.header li{
+    color: goldenrod;
+    
+}
+.login {
+  margin-bottom: 210px;
+}
+
+.input-1{
+    width: 100%;
+    height: 40px;
+    background-color: rgb(47, 46, 46);
+    border: none;
+    border-radius: 999px;
+    /* outline: 1px solid red; */
+    color: white;
+    padding-left: 10px;
+    margin-top: 5px;
+}
+
+.login-details, .sign-up-details{
+    width: 50%;
+    margin: auto;
+}
+
+.sign-up-details span,
+.transfer-card span,
+.user-amnt span,
+.b-span{
+    font-size: 13px;
+    color: red;
+    font-family: 600;
+}
+
+.b-span{
+     font-size: 13px;
+    color: red;
+    font-family: 600;
+}
+
+.login-details label, 
+.sign-up-details label,
+.page-right label,
+.transfer-card label,
+.user-amnt label{
+    color: goldenrod;
+    font-size: 18px;
+    /* margin-bottom: 10px; */
+}
+
+.login p, .sign-up p{
+    padding-top: 10px;
+    text-align: center;
+    color: white;
+}
+
+.login a, 
+.sign-up a{
+    color: goldenrod;
+    text-decoration: none;
+}
+
+.button{
+    width: 20%;
+     margin: auto;
+}
+
+.button button,
+.page-right button{
+    width: 100%;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 0px;
+    text-align: center;
+    color:white;
+    background-color: red;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.header button{
+    width: 50%;
+    margin: auto;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 0px;
+    text-align: center;
+    color:white;
+    background-color: red;
+    margin-top: 15px;
+    margin-left: 150px;
+    margin-top: 40px;
+    font-weight: 600;
+}
+
+.sign-up{
+    width: 60%;
+    margin: auto;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.sign-input,
+ .page-right select,
+ .page-right input,
+ .pay-select select,
+ .transfer-card input{
+    width: 100%;
+    height: 40px;
+    background-color: rgb(47, 46, 46);
+    border: none;
+    border-radius: 999px;
+    /* outline: 1px solid red; */
+    color: white;
+    padding-left: 10px;
+    margin-bottom: 20px;
+    margin-top: 5px;
+}
+
+.top-menu{
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin: auto;
+    margin-top: 50px;
+    align-items: center;
+}
+
+.search-bar{
+    width: 60%;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.search-bar input{
+    width: 100%;
+    height: 40px;
+    border-radius: 999px;
+    background-color: rgb(71, 71, 71);
+    padding-left: 20px;
+    border: none;
+    color: wheat;
+    font-size: 15px;
+}
+
+.search-bar input::placeholder{
+    color: goldenrod;
+    font-size: 15px;
+    opacity: .3;
+}
+
+.search-bar img{
+    width: 20px;
+    height: 20px;
+}
+
+.profile-container{
+    width: 20%;
+    height: 200px;
+    margin: auto;
+    padding: 5px;
+    margin-bottom: 30px;
+    
+    /* position: fixed; */
+}
+
+.profile-container img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    /* margin-bottom: 50px; */
+    /* border: 2px solid red; */
+    
+}
+
+.user-profile h3{
+    color: white;
+    font-size: 18px;
+    text-align: center;
+}
+
+.user-profile p{
+   color: red;
+   font-size: 18px;
+   text-align: center;
+}
+
+.genre-list{
+    width: 80%;
+    display: flex;
+    gap: 15px;
+    margin: auto;
+    margin-top: 10px;
+}
+
+.genre-list a{
+    text-decoration: none;
+    color: white;
+    list-style: none;
+    font-size: 18px;
+    font-weight: 600;
+
+}
+
+.genre-list a :hover{
+   color: red;
+   transition: .3s ease-in-out;
+}
+
+.container{
+    display: flex;
+    width: 95%;
+    margin:  0 auto;
+    height: 530px;
+    padding: 30px 0;
+}
+
+.page-left{
+    width: 50%;
+    height: 100%;
+    margin: auto;
+    height: 100%;
+}
+
+.page-left img{
+    height: 100%;
+    width: 100%;
+    /* object-position: center; */
+    /* object-fit: cover; */
+}
+
+.page-right{
+    height: 100%;
+    width: 50%;
+    margin: auto;
+    background-color: black;
+}
+
+.page-right h3{
+    font-size: 30px;
+    color: red;
+    text-align: center;
+    text-transform: uppercase;
+    margin-top: 50px;
+}
+.page-right p{
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+    text-transform: uppercase;
+}
+
+.btn-span{
+    font-size: 20px;
+    width: 90%;
+    margin: auto;
+    color: white;
+}
+
+.book{
+    width: 70%;
+    margin: auto;
+}
+
+.payment{
+    width: 80%;
+    margin: auto;
+    margin-top: 150px;
+}
+
+.payment h1 {
+   color: red;
+   font-size: 40px;
+   text-transform: uppercase;
+   text-align: center;
+}
+
+.pay-select{
+    width: 60%;
+    margin: auto;
+}
+
+.pay-btn{
+    width: 20%;
+    margin: auto;
+}
+.pay-btn button{
+    width: 100%;
+    margin: auto;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 0px;
+    /* text-align: center; */
+    color:white;
+    background-color: red;
+    /* margin-top: 15px; */
+    font-weight: 600;
+}
+
+/* .pay-select select{
+ */
+
+
+.transfer-card{
+    display: flex;
+    width: 50%;
+    margin: auto;
+    gap: 40px;
+}
+
+/* .transfer-card input{
+    width: 50%;
+    margin: auto;
+} */
+
+.ticket{
+    width: 50%;
+    margin: auto;
+    line-height: 2.5;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.ticket h1{
+    font-size: 40px;
+    color: red;
+    text-align: center;
+    text-transform: uppercase;
+    margin-top: 50px;
+}
+
+.Name{
+    text-align: center;
+    color: goldenrod;
+    font-size: 25px;
+    text-transform: uppercase;
+}
+
+.name{
+    text-align: center;
+    color:white;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+.pay-select span{
+    color: white;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.user-amnt{
+    width: 30%;
+    margin: auto;
+}
+.user-account{
+    width: 100%;
+    margin: auto;
+    height: 40px;
+    background-color: rgb(47, 46, 46);
+    border: none;
+    border-radius: 999px;
+    /* outline: 1px solid red; */
+    color: white;
+    padding-left: 10px;
+    margin-bottom: 20px;
+    margin-top: 5px;
+}
+
+.hide{
+    display: none;
+}
+
+
+.movie-display{
+    display: flex;
+    gap: 20px;
+    width: 95%;
+    margin: auto;
+    margin-top: 100px;
+}
+.movie-display h3{
+    color: goldenrod;
+    font-size: 20px;
+}
+
+.movie-box{
+    width: 50%;
+    margin: auto;
+    height: 400px;
+    
+}
+
+.movie-box p {
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.movie-img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    /* object-position: center; */
+}
+
+
+
+.movie-box button{
+    width: 100%;
+    height: 30px;
+    border-radius: 10px;
+    background-color: goldenrod;
+    border: none;
+    margin-top: 10px;
+    color: red;
+    font-weight: 500;
+    font-size: 15px;
+    text-transform: uppercase;
+    
+}
+
+.movie-box button:hover,
+.ticket-banner button:hover{
+    background-color: red;
+    color: gold;
+    transition: .3s ease-in-out;
+}
+
+.footer{
+    width: 100%;
+    margin: auto;
+    margin-top: 200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    max-width: 900px;
+    background-color: black;
+}
+
+.top-footer {
+    width: 80%;
+    margin: auto;
+    color: red;
+    display: flex;
+    font-size: 16px;
+}
+.top-footer span{
+    color: white;
+}
+
+.socials{
+    display: flex;
+    gap: 20px;
+}
+.social-img{
+    width: 30px;
+}
+
+
+.ticket-banner{
+    display: grid;
+    grid-template-columns:  auto auto  ;
+    gap: 20px;
+    height: 400px;
+    width: 90%;
+    margin: auto;
+    margin-top: 40px;
+}
+.ticket-banner img{
+    width: 100%;
+    height: 350px;
+    border: 1px solid gray;
+    /* box-shadow: 2px 2px 10px rgb(71, 71, 71); */
+    /* object-fit: cover; */
+    /* border-radius: 250px; */
+    object-position: center;
+}
+
+.ticket-banner button{
+ width: 50%;
+ margin: auto;
+ background-color: goldenrod;
+ color: red;
+ border-radius: 50px;
+ margin-left: 150px;
+ border: none;
+ height: 50px;
+ margin-bottom: 20px;
+}
+
+
+
+
+@media (max-width:924px){
+    .movie-display{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 40px;
+    width: 90%;
+    margin: auto;
+    margin-top: 50px;
+    padding-top: 30px;
+    }
+    .movie-box{
+    width: 100%;
+    margin: auto;
+    height: 400px;
+    margin-top: 50px;
+}
+    .movie-display h3{
+        display: none;
+    }
+    .ticket-banner{
+    display: grid;
+    grid-template-columns:  auto auto  ;
+    gap: 20px;
+    height: 400px;
+    width: 90%;
+    margin: auto;
+  
+}
+.ticket-banner button{
+ width: 50%;
+ margin: auto;
+ background-color: goldenrod;
+ color: red;
+ border-radius: 50px;
+ margin-left: 90px;
+ border: none;
+}
+.header ul{
+    width: 55%;
+    margin: auto;
+}
+
+}
+@media (max-width:675px ){
+    .footer{
+    width: 100%;
+    margin-bottom: 0px;
+    margin-top: 100px;
+    display: block;
+    align-items: center;
+    background-color: black;
+    padding: 10px 0px;
+    /* padding-left: 120px; */
+    
+}
+.top-footer {
+    color: red;
+    display: block;
+    font-size: 16px;
+    /* margin-bottom: 20px; */
+    text-align: center;
+    width: 80%;
+    margin: auto;
+}
+.socials{
+    width: 40%;
+    margin: auto;
+    margin-top: 20px;
+}
+.header{
+    width: 80%;
+    margin: auto;
+    margin-top: 100px;
+    margin-bottom: 30px;
+}
+.login-details, .sign-up-details{
+    width: 80%;
+    margin: auto;
+}
+.login {
+
+    margin-bottom: 50px;
+}
+.sign-up{
+    width: 80%;
+    margin: auto;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.movie-display{
+    display: block;
+    gap: 20px;
+    width: 90%;
+    margin: auto;
+    margin-top: 50px;
+    padding-top: 30px;
+}
+.movie-box{
+    width: 100%;
+    margin: auto;
+    height: 350px;
+    margin-top: 100px;
+   
+}
+.movie-display h3{
+    color: white;
+    font-size: 20px;
+    margin-top: 20px;
+}
+.search-bar{
+    width: 80%;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+
+}
+.genre-list a{
+    text-decoration: none;
+    color: white;
+    list-style: none;
+    font-size: 15px;
+    font-weight: 600;
+}
+.container{
+    display: block;
+    width: 95%;
+    margin: auto;
+    height: 530px;
+
+}
+.page-left{
+    width: 90%;
+    height: 100%;
+    margin: auto;
+    height: 100%;
+    display: none;
+}
+.page-right{
+    height: 100%;
+    width: 90%;
+    margin: auto;
+    background-color: black;
+}
+.transfer-card{
+    display: block;
+    width: 50%;
+    margin: auto;
+    gap: 40px;
+}
+.user-amnt{
+    width: 50%;
+    margin: auto;
+}
+.ticket-banner{
+    display: grid;
+    grid-template-columns:  auto  ;
+    gap: 20px;
+    height: 400px;
+    width: 90%;
+    margin: auto;
+}
+.ticket-banner button{
+ width: 50%;
+ margin: auto;
+ background-color: goldenrod;
+ color: red;
+ border-radius: 50px;
+ margin-left: 110px;
+ border: none;
+
+}
+.profile-container{
+    width: 30%;
+    height: 200px;
+    margin: auto;
+    padding: 5px;
+    
+}
+.header ul{
+    width: 50%;
+    margin: auto;
+}
+
+}
+@media (min-width:2000px){
+    .ticket{
+    width: 50%;
+    margin: auto;
+    line-height: 2.5;
+    margin-top: 200px;
+    margin-bottom: 100px;
+}
+}
+
+
+
+
